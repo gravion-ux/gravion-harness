@@ -58,6 +58,8 @@ const PATTERNS = Object.freeze([
   },
 ]);
 
+const COOKIE_RE = /(\bcookie["']?\s*[:=]\s*)([^\r\n]+)/gi;
+
 const AUTHORIZATION_RE =
   /(\b(?:proxy-)?authorization["']?\s*[:=]\s*)("[^"\n]*"|'[^'\n]*'|[^\r\n]*)/gi;
 
@@ -103,6 +105,8 @@ function redactSecrets(value) {
     const quote = rawValue.startsWith('"') ? '"' : rawValue.startsWith("'") ? "'" : '';
     return `${name}${separator}${quote}[REDACTED]${quote}`;
   });
+
+  text = text.replace(COOKIE_RE, '$1[REDACTED]');
 
   text = text.replace(/\b(Bearer\s+)[A-Za-z0-9._~+/=-]{8,}/gi, '$1[REDACTED]');
 
