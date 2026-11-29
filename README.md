@@ -216,7 +216,7 @@ than only the conclusion. A finding without evidence is an opinion.
 ## Development
 
 ```bash
-npm test     # 142 tests, node:test, no runner needed
+npm test     # 143 tests, node:test, no runner needed
 npm run check  # syntax check every source file
 npm run coverage  # the suite with coverage, writes lcov.info (Node >= 22)
 ```
