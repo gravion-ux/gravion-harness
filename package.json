@@ -1,8 +1,16 @@
 {
   "name": "gravion-harness",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "AI-assisted security testing harness for authorized targets, with scoped targets, approval controls, sandboxed execution and tamper-evident audit logs.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gravion-ux/gravion-harness.git"
+  },
+  "homepage": "https://github.com/gravion-ux/gravion-harness#readme",
+  "bugs": {
+    "url": "https://github.com/gravion-ux/gravion-harness/issues"
+  },
   "author": "gravion-ux",
   "type": "commonjs",
   "main": "src/harness.js",
